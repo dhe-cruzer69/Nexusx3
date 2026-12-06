@@ -1,4 +1,4 @@
-# Project Scaffold + X4-ARX369 Ω Beast Arsenal
+# Nexusx3
 
 This repository remains the Node.js/Express application scaffold and now contains a **dependency-light X4 runtime MVP** under `x4/`.
 
